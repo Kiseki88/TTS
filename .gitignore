@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.env
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Node (if you use frontend)
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Compiled files
+*.out
+*.class
+
+# Temporary files
+*.tmp
+*.swp
+
+# Coverage / testing
+.coverage
+htmlcov/
+
+# Git
+*.orig
+
+# Large files (optional)
+*.zip
+*.tar
+*.gz
